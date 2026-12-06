@@ -1,0 +1,16 @@
+{
+  "source": "Hyperliquid official Info API",
+  "market": "xyz:SPCX",
+  "fetched_at": "2026-12-06T17:29:08.304Z",
+  "fetched_at_unix_ms": 1796578148304,
+  "mark_price": 133.7,
+  "oracle_price": 133.75,
+  "mid_price": 133.695,
+  "best_bid": 133.69,
+  "best_ask": 133.7,
+  "funding_rate_hourly": -0.0000347276,
+  "open_interest_usd": 114880045.728,
+  "volume_24h_usd": 7431632.974299996,
+  "previous_day_price": 132.1,
+  "change_24h_percent": 1.2112036336108911
+}
